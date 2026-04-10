@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    background-color: orangered;
+}
+
+.context{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    gap: 1rem;
+}
+
+.team{
+    background-color: chartreuse;
+}
+
+.hero1{
+    grid-row: span 20;
+
+}
+
+.hero2{
+    grid-row: span 7;
+}
+
+.hero3{
+    grid-row: span 5;  
+}
+
+
+
+/* .hero28{
+    grid-row: span 13;
+} */
+
